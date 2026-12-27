@@ -3,6 +3,6 @@ declare(strict_types=1);
 
 use App\Controllers\HomeController;
 
-/** var App\Route $router */
+/** @var App\Router $router */
 
 $router->get('/', [HomeController::class, 'index']);
